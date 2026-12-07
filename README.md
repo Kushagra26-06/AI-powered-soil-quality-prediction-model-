@@ -1,4 +1,4 @@
-# AI-Powered Soil Quality Prediction System 🌱
+# AI-Powered Soil Quality Prediction System 🌱 
 
 An intelligent, full-stack machine learning application designed to predict soil fertility levels, calculate overall soil health scores, and provide actionable, personalized agricultural recommendations based on chemical and physical soil parameters.
 
